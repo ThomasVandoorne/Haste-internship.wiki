@@ -72,6 +72,10 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4288000d-2d
 
 ### Video 2
 
+Deze video heeft een simpel doel, showcase de kandidaten door steeds een nieuwe naam te laten verschijnen wanneer de doos een kwartslag draait.
+
+Deze animatie werd nogmaals in Cinema 4D uitgevoerd. Ik maakte een eerste versie waar ik steeds de texture keyframe, zo kon ik op een efficiënte manier verschillende namen showcasen op dezelfde zijden. Dit had jammer genoeg 1 nadeel: dit zorgt voor stretching van de letters, wat heel irritant kan zijn voor meerdere texture files. We besloten om over te schakelen naar Text Splines en deze als child te linken aan de doos, zo kun je de tekst ook keyframen en ze mee laten bewegen met de parent.
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
 
 
