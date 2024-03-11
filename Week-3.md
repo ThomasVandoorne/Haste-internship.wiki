@@ -1,5 +1,7 @@
 Deze week waren er 2 opdrachten waar ik aan mocht werken: enerzijds het project voor ORG Permanent Modernity waar ik reeds al aan gewerkt had en anderzijds een nieuwe klant.
 
+Ik heb besloten om mijn weekly reports vanaf nu op github te doen omdat ik hier de optie heb om mijn videofiles gratis te uploadden.
+
 ## ORG Permanent Modernity
 
 Een van de eerste zaken die deze week op de planning stond was een gesprek voeren met Rana van ORG Per Mod. In dit gesprek kreeg Rana de kans om het resultaat te bekijken, de nodige vragen te stellen en het achteraf te bespreken met haar collega’s. 
