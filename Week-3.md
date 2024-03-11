@@ -60,6 +60,11 @@ We probeerden enkele verschillende layouts om de lampen een tof effect te geven.
 
 **Character 4:** deze is vrij vanzelfsprekend. De tekst moet op de doos worden getoond, om dit consistent met de andere videos te houden zorgde ik ervoor dat letters op dezelfde grootte en kleur aanwezig zijn.
 
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4288000d-2d9d-405b-8e11-0601851996d8
+
+
+
 ### Video 2
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
