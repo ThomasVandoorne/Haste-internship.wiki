@@ -36,8 +36,11 @@ In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte 
 We maakten met Midjourney enkele iteraties om een mooi kunstwerk te bekomen. Het werk moest een klassieke feel hebben, dus prompte ik enkele kunstenaars zoals Rubens en Carravagio.
 
 Prompts hiervoor waren:
+
 oil painting with flowers classic Rubens --ar 16:9 --s 50 --v 6.0
+
 oil painting with flowers classic Carravaggio --ar 16:9 --s 50 --v 6.0
+
 random classic painting --ar 16:9 --s 50 --v 6.0
 
 
