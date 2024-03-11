@@ -17,6 +17,16 @@ Mobile versie van deze pagina: toegankelijk wanneer de klant haar input deelt, r
 
 Deze aanpassingen werden binnen de 24 uur gerealiseerd, Rana ging verder nog bespreken met haar collega’s voor andere toepassingen: uiteindelijk was het enige dat nog aanpast moest worden het toevoegen van het logo “De Grote Verbinding”.
 
+# Opdracht 2
+
+… is een klant waar Haste al opdrachten voor heeft gemaakt. 
+
+Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een gelijkaardige manier 2 nieuwe videos ontvangen. Ultimas stuurde enkele voorstellen qua assets gemaakt door hun interne designer.
+
+### Video 1
+
+In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte animatie doen en erna overgaan naar de volgende character.
+
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
 
