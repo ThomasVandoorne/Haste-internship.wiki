@@ -35,6 +35,11 @@ In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte 
 
 We maakten met Midjourney enkele iteraties om een mooi kunstwerk te bekomen. Het werk moest een klassieke feel hebben, dus prompte ik enkele kunstenaars zoals Mondriaan en Carravagio.
 
+![AI_Flowers_1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5c06da96-9959-4da7-9f6a-513e1ce5360d)
+![AI_Flowers_2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/3f19b702-ead0-448c-a51d-d9039980f2db)
+![AI_Flowers_3](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/91457225-1e6d-42f2-be8a-5f353b211255)
+
+
 Met Cinema 4D modelden we een kader en gebruikten de reeds gebruikte asset van een kartonnen doos als parent om ze zo seamless gelinkt te animeren.
 
 
