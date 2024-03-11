@@ -21,9 +21,9 @@ Deze aanpassingen werden binnen de 24 uur gerealiseerd, Rana ging verder nog bes
 
 # Oval Office: Ultimas
 
-… is een klant waar Haste al opdrachten voor heeft gemaakt. 
+Oval Office is een klant waar Haste al opdrachten voor heeft gemaakt. 
 
-Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een gelijkaardige manier 2 nieuwe videos ontvangen. Ultimas stuurde enkele voorstellen qua assets gemaakt door hun interne designer.
+Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een gelijkaardige manier 2 nieuwe videos ontvangen. Ze stuurden enkele voorstellen qua assets gemaakt door hun interne designer.
 
 ## Video 1
 
