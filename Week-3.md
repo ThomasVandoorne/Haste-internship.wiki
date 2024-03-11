@@ -25,7 +25,7 @@ Deze aanpassingen werden binnen de 24 uur gerealiseerd, Rana ging verder nog bes
 
 Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een gelijkaardige manier 2 nieuwe videos ontvangen. Ultimas stuurde enkele voorstellen qua assets gemaakt door hun interne designer.
 
-### Video 1
+## Video 1
 
 In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte animatie doen en erna overgaan naar de volgende character.
 
@@ -70,7 +70,7 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4288000d-2d
 
 
 
-### Video 2
+## Video 2
 
 Deze video heeft een simpel doel, showcase de kandidaten door steeds een nieuwe naam te laten verschijnen wanneer de doos een kwartslag draait.
 
