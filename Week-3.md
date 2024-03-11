@@ -1,6 +1,6 @@
 Deze week waren er 2 opdrachten waar ik aan mocht werken: enerzijds het project voor ORG Permanent Modernity waar ik reeds al aan gewerkt had en anderzijds een nieuwe klant.
 
-Ik heb besloten om mijn weekly reports vanaf nu op github te doen omdat ik hier de optie heb om mijn videofiles gratis te uploadden.
+Ik heb besloten om mijn weekly reports vanaf nu op github te doen omdat ik hier de optie heb om mijn videofiles gratis te uploaden.
 
 # ORG Permanent Modernity
 
