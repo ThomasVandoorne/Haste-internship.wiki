@@ -15,6 +15,8 @@ Mobile versie van deze pagina: toegankelijk wanneer de klant haar input deelt, r
 
 <img width="280" alt="Heatmap_mobile" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/1a15da91-993a-44b9-a110-c9f23c4c18d5">
 
+Deze aanpassingen werden binnen de 24 uur gerealiseerd, Rana ging verder nog bespreken met haar collega’s voor andere toepassingen: uiteindelijk was het enige dat nog aanpast moest worden het toevoegen van het logo “De Grote Verbinding”.
+
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
 
