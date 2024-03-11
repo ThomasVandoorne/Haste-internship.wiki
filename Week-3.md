@@ -10,6 +10,8 @@ Enkele zaken werden aangehaald: de website zou in het Nederlands moeten staan in
 
 <img width="1440" alt="heatmap_Desktop" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/918f31fe-fa8f-4113-839e-554bbb42d20c">
 
+Mobile versie van deze pagina: toegankelijk wanneer de klant haar input deelt, refresht niet en is navigeerbaar.
+
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
 
