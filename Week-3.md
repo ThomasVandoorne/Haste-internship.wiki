@@ -77,6 +77,9 @@ We probeerden enkele verschillende layouts om de lampen een tof effect te geven.
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4288000d-2d9d-405b-8e11-0601851996d8
 
+Dieter voegde ten slotte nog enkele transitions en effecten toe om de video interessanter te maken, deze video werd uiteindelijk als eerste versie naar de klant verstuurd.
+
+
 
 
 ## Video 2
