@@ -19,7 +19,7 @@ Mobile versie van deze pagina: toegankelijk wanneer de klant haar input deelt, r
 
 Deze aanpassingen werden binnen de 24 uur gerealiseerd, Rana ging verder nog bespreken met haar collega’s voor andere toepassingen: uiteindelijk was het enige dat nog aanpast moest worden het toevoegen van het logo “De Grote Verbinding”.
 
-# Opdracht 2
+# Oval Office: Ultimas
 
 … is een klant waar Haste al opdrachten voor heeft gemaakt. 
 
