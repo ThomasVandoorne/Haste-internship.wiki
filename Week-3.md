@@ -80,6 +80,8 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4288000d-2d
 Dieter voegde ten slotte nog enkele transitions en effecten toe om de video interessanter te maken, deze video werd uiteindelijk als eerste versie naar de klant verstuurd.
 
 
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/49334cc7-909b-482e-a9d9-f5b89123904b
+
 
 
 ## Video 2
