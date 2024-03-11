@@ -33,7 +33,13 @@ In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte 
 
 **Character 1:** hier gaat het om kunst tentoonstellingen. Er werd voorgesteld om deze te animaten met de linten die je onderaan de doos kunt zien. Dieter en ik besloten om van dit idee af te stappen en besloten om een simpel schilderij op de doos te hangen, dit maakt het wat simpeler en brengt de boodschap ook over.
 
-We maakten met Midjourney enkele iteraties om een mooi kunstwerk te bekomen. Het werk moest een klassieke feel hebben, dus prompte ik enkele kunstenaars zoals Mondriaan en Carravagio.
+We maakten met Midjourney enkele iteraties om een mooi kunstwerk te bekomen. Het werk moest een klassieke feel hebben, dus prompte ik enkele kunstenaars zoals Rubens en Carravagio.
+
+Prompts hiervoor waren:
+oil painting with flowers classic Rubens --ar 16:9 --s 50 --v 6.0
+oil painting with flowers classic Carravaggio --ar 16:9 --s 50 --v 6.0
+random classic painting --ar 16:9 --s 50 --v 6.0
+
 
 ![AI_Flowers_1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5c06da96-9959-4da7-9f6a-513e1ce5360d)
 ![AI_Flowers_2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/3f19b702-ead0-448c-a51d-d9039980f2db)
