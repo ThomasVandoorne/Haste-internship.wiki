@@ -28,6 +28,9 @@ Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een 
 In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte animatie doen en erna overgaan naar de volgende character.
 
 
+
+### Video 2
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
 
 
