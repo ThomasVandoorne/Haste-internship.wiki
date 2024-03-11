@@ -1,0 +1,16 @@
+Deze week waren er 2 opdrachten waar ik aan mocht werken: enerzijds het project voor ORG Permanent Modernity waar ik reeds al aan gewerkt had en anderzijds een nieuwe klant.
+
+## ORG Permanent Modernity
+
+Een van de eerste zaken die deze week op de planning stond was een gesprek voeren met Rana van ORG Per Mod. In dit gesprek kreeg Rana de kans om het resultaat te bekijken, de nodige vragen te stellen en het achteraf te bespreken met haar collega’s. 
+
+Enkele zaken werden aangehaald: de website zou in het Nederlands moeten staan in plaats van Engels (dit werd eerder nog niet aangehaald), de kaart mag meer ingezoomd zijn op de stad Antwerpen. De meeste bezoekers zullen in deze omstreken vertrekken, toch is er nog steeds de mogelijkheid om te navigeren over de hele wereld wanneer de bezoeker zijn telefoon gebruikt.
+
+**Fixed screen die geprojecteerd zal worden binnen het evenement (refresh elke 10 seconden)**
+
+<img width="1440" alt="heatmap_Desktop" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/918f31fe-fa8f-4113-839e-554bbb42d20c">
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/56972202-e98e-46e2-ad8d-a9c1d0a37d2f
+
+
