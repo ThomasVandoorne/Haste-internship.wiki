@@ -25,6 +25,9 @@ Oval Office is een klant waar Haste al opdrachten voor heeft gemaakt.
 
 Dieter had al enkele videos voor hun awards gemaakt. De klant wilt graag op een gelijkaardige manier 2 nieuwe videos ontvangen. Ze stuurden enkele voorstellen qua assets gemaakt door hun interne designer.
 
+Voor deze videos maken we gebruik van de software Cinema 4D, we krijgen de kans om assets van de vorige inzendingen te gebruiken. Sommige models zijn dus al klaar voor gebruik.
+
+
 ## Video 1
 
 In deze video worden 4 verschillende beelden voorgesteld. Deze moeten een korte animatie doen en erna overgaan naar de volgende character.
