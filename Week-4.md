@@ -1,3 +1,8 @@
+
+## Documentatie opdracht ORG Permanent Modernity
+
+Donderdag en vrijdag waren er problemen met het treinverkeer waardoor ik niet in Antwerpen geraakte onder de 2 uur. Omdat ik vanaf thuis niet met Cinema 4D kon werken stelden Dieter en Pieter voor om de documentatie over de opdracht van ORG Permanent Modernity in orde te brengen. Zo kunnen ze bij gelijkaardige projecten in de toekomst snel oplossingen terugvinden.
+
 ![1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/f7ba9ccb-3ffa-484f-b566-f4c9e824a017)
 ![2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/aef1a7ba-9951-4628-9fda-f1a75ff9c5ae)
 ![3](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4d4b3a66-eae6-422e-9688-dc79a5d47a15)
