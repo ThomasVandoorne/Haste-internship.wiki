@@ -22,8 +22,13 @@ Deze week waren er geen opdrachten waar ik aan kon werken, dus besloot Pieter om
 
 ## Enkele testbeelden
 
-Hier zijn enkele testbeelden die ik maakte, deze zijn nog niet in een samenhangende animatie. De eerste shot maakte ik met een cloner modifier, random effector, rigid bodies, plain effectors... Voor de fles zelf maakte ik mijn eigen materiaal, ik volgde tutorials en sprak met Pieter om de fles subsurface scattering te geven (een voorbeeld hiervan is hoe licht door de huid gaat, dit geld ook voor plastiek.
+Hier zijn enkele testbeelden die ik maakte, deze zijn nog niet in een samenhangende animatie. De eerste shot maakte ik met een cloner modifier, random effector, rigid bodies, plain effectors... Voor de fles zelf maakte ik mijn eigen materiaal, ik volgde tutorials en sprak met Pieter om de fles subsurface scattering te geven (een voorbeeld hiervan is hoe licht door de huid gaat, dit geld ook voor plastiek).
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c1fe02d8-06a5-47cd-b8a4-b8b8decff37f
+
+![Untitled_2_0000](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/52bf47db-0b6b-49d3-a0a7-c30c9bb4f7cc)
+![Untitled_2_0001](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/82e079b8-b391-4935-b915-d2bfcce58f4c)
+![node editor](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/443535e8-aff4-46b1-aa48-91478efd2e8b)
+
 
 
