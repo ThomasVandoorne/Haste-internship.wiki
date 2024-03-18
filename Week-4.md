@@ -26,6 +26,13 @@ Hier zijn enkele testbeelden die ik maakte, deze zijn nog niet in een samenhange
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c1fe02d8-06a5-47cd-b8a4-b8b8decff37f
 
+## Node Editor
+
+Ik verdiepte me in de octane node editor om unieke resultaten te bekomen voor mijn materials. Voor deze fiets nam ik inspiratie van car paint, dit kan je bekomen door middel van "Flakes" te gebruiken, flakes kan je genereren voor je hele model.
+
+![image](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/70eb9f4d-e46d-4dd0-add2-e0744253deba)
+
+
 ![Untitled_2_0000](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/52bf47db-0b6b-49d3-a0a7-c30c9bb4f7cc)
 ![Untitled_2_0001](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/82e079b8-b391-4935-b915-d2bfcce58f4c)
 ![node editor](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/443535e8-aff4-46b1-aa48-91478efd2e8b)
