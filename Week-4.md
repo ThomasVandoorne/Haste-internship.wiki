@@ -14,3 +14,11 @@ Donderdag en vrijdag waren er problemen met het treinverkeer waardoor ik niet in
 ![9](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/0de1a62c-ed61-4222-aab7-1747e04da2ea)
 ![10](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/48d21a33-25f6-4600-8f3b-ce5896821263)
 ![11](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/01ef5479-16ec-48aa-b051-d2730902fe3c)
+
+# Opdracht Cinema 4D: Voyager oefening
+
+Deze week waren er geen opdrachten waar ik aan kon werken, dus besloot Pieter om me aan het werk te zetten met een van hun vorige opdrachten. Voyager is een voormalige klant, zij gaven Haste een 3D model die zijn konden animeren. Omdat Cinema 4D vrij nieuw is voor mij is dit een perfecte opdracht om te oefenen en nieuwe technieken te ontdekken. Ik leerde met textures werken, modifiers...
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c1fe02d8-06a5-47cd-b8a4-b8b8decff37f
+
+
