@@ -19,6 +19,11 @@ Donderdag en vrijdag waren er problemen met het treinverkeer waardoor ik niet in
 
 Deze week waren er geen opdrachten waar ik aan kon werken, dus besloot Pieter om me aan het werk te zetten met een van hun vorige opdrachten. Voyager is een voormalige klant, zij gaven Haste een 3D model die zijn konden animeren. Omdat Cinema 4D vrij nieuw is voor mij is dit een perfecte opdracht om te oefenen en nieuwe technieken te ontdekken. Ik leerde met textures werken, modifiers...
 
+
+## Enkele testbeelden
+
+Hier zijn enkele testbeelden die ik maakte, deze zijn nog niet in een samenhangende animatie. De eerste shot maakte ik met een cloner modifier, random effector, rigid bodies, plain effectors... Voor de fles zelf maakte ik mijn eigen materiaal, ik volgde tutorials en sprak met Pieter om de fles subsurface scattering te geven (een voorbeeld hiervan is hoe licht door de huid gaat, dit geld ook voor plastiek.
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c1fe02d8-06a5-47cd-b8a4-b8b8decff37f
 
 
