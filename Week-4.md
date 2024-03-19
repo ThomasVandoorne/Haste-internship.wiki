@@ -19,6 +19,16 @@ Donderdag en vrijdag waren er problemen met het treinverkeer waardoor ik niet in
 
 Deze week waren er geen opdrachten waar ik aan kon werken, dus besloot Pieter om me aan het werk te zetten met een van hun vorige opdrachten. Voyager is een voormalige klant, zij gaven Haste een 3D model die zijn konden animeren. Omdat Cinema 4D vrij nieuw is voor mij is dit een perfecte opdracht om te oefenen en nieuwe technieken te ontdekken. Ik leerde met textures werken, modifiers...
 
+## Storyboarding
+
+Het doel van de opdracht was om een korte video te maken met 3 a 4 shots om een onderdeel van de fiets te promoten, ik koos in dit geval een drinkbus. 
+
+Ik probeerde verschillende storyboards door ze ook eens op cinema 4D te previewen. Een definitief script is nog niet volledig klaar omdat ik nog met nieuwe technieken aan het experimenteren ben.
+
+Het gaat uiteindelijk wel belangrijk zijn om een samenhangende animatie te maken met goeie matchcuts.
+
+![IMG_2F043487CCB3-1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/ebb586cc-338c-4ad1-988a-02a072e924c3)
+
 
 ## Enkele testbeelden
 
