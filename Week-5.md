@@ -16,7 +16,8 @@ Hier zijn de elementen die ik integreerde in de video:
 - Fast paced begeleidende tekst, hier wordt af en toe geëxperimenteerd met Typo. Dit aspect is geïnspireerd door Apple's "Don't blink" commercial.
 - Werken van Dieter en Pieter die het script ondersteunen.
 - Een transition die ik maakte via cinema 4D (computer closing: low quality render)
-- 
+- Beelden die ik maakte met gebruik van Midjourney, dit is om een algemeen beeld te geven vqn hoe de video er uit zou moeten zijn wanneer we deze uitwerken
+- Enkele inspiratie beelden zoals de tijger om een beeld te hebben van hoe dit in de video eruit kan zien zonder er al al te veel tijd in te steken.
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8fe32aad-4d09-4985-a5b2-0ef2b3f77ff9
 
