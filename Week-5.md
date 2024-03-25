@@ -39,3 +39,10 @@ De 2 relevantste opties waren Adobe Aero en Meta Spark AR, ik deed wat basis exp
 ![6](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/462fe7f1-00f4-41ad-89fd-886c1dfc869c)
 
 
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/9af9fe0d-64e5-4b4f-9559-9dc5897c7305
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4d475c78-39a3-41c2-a674-2a564532c7d5
+
+
+
