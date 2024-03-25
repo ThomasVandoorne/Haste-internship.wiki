@@ -9,3 +9,10 @@ Het uiteindelijke doel is om 3 videos te maken 1 van 30 seconden, 1 van 3 minute
 [Haste video transcript.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/14747667/Haste.video.transcript.pdf)
 
 Dieter schreef vooraf al een tekst voor de video van 30 seconden. Pieter en ik dachten na over mogelijke visuele elementen, overgangen... die we uiteindelijk in de video kunnen integreren. Ondertussen was Dieter de audio in orde aan het brengen, deze konden we dan gebruiken om een eerste versie te maken van de video (soort van animatic).
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8fe32aad-4d09-4985-a5b2-0ef2b3f77ff9
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/75bdcace-aaab-485c-b7c7-92d23cf03c6e
+
