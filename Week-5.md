@@ -25,6 +25,12 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/75bdcace-aa
 
 ## Tomorrowland AR experience
 
+Deze week kregen we een opdracht binnen van Tomorrowland, meer bepaald hun clothing line. Ze willen graag een AR experience voor hun nieuwe collectie die ze op hun social media kunnen launchen. 
+
+Omdat Pieter en Dieter dit nog niet eerder gedaan hadden vroegen ze mij om wat research te doen naar de verschillende software, welke mogelijkheden ze bieden enz. 
+
+De 2 relevantste opties waren Adobe Aero en Meta Spark AR, ik deed wat basis experimenten om de software te begrijpen en dit dan uiteindelijk ook aan Pieter en Dieter te tonen.
+
 ![1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a0fe2738-4aa9-4500-b35f-3eb7036b43fc)
 ![2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a6522353-7035-42e8-948a-fffebbc977c4)
 ![3](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/ba69329a-2f72-4e99-8451-29f531033e19)
