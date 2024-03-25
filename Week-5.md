@@ -2,6 +2,10 @@
 
 Deze week besloten Pieter en Dieter te beginnen aan aan video voor hun socials, business... Het doel van de video is om op een duidelijke manier te vertellen wat zij kunnen betekenen voor hun klant in plaats van gewoon een showreel te tonen. Het is belangrijk voor Haste dat de klant duidelijk weet dat ze bij Haste een goed doordacht en relevant resultaat zullen ontvangen met een sterke uitwerking.
 
+Het uiteindelijke doel is om 3 videos te maken 1 van 30 seconden, 1 van 3 minuten en 1 die ertussenin valt. Voor Dieter en Pieter is dit een goede manier om aan te tonen dat je een boodschap op verschillende manieren kan overbrengen en dat content heel flexibel kan zijn, het is gewoon belangrijk om de juiste content te gebruiken voor de juiste situatie.
+
 ## Script voor video
 
 [Haste video transcript.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/14747667/Haste.video.transcript.pdf)
+
+Dieter schreef vooraf al een tekst voor de video van 30 seconden. Pieter en ik dachten na over mogelijke visuele elementen, overgangen... die we uiteindelijk in de video kunnen integreren.
