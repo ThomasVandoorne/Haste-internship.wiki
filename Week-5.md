@@ -12,6 +12,12 @@ Dieter schreef vooraf al een tekst voor de video van 30 seconden. Pieter en ik d
 
 Hier zijn 2 iteraties van het einde van de week, deze animatie is een goeie reference voor wanneer we verder gaan met het maken van de video.
 
+Hier zijn de elementen die ik integreerde in de video:
+- Fast paced begeleidende tekst, hier wordt af en toe geëxperimenteerd met Typo. Dit aspect is geïnspireerd door Apple's "Don't blink" commercial.
+- Werken van Dieter en Pieter die het script ondersteunen.
+- Een transition die ik maakte via cinema 4D (computer closing: low quality render)
+- 
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8fe32aad-4d09-4985-a5b2-0ef2b3f77ff9
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/75bdcace-aaab-485c-b7c7-92d23cf03c6e
