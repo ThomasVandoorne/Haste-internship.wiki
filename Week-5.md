@@ -30,6 +30,22 @@ Voor de beginnende shot van de video maakte Pieter een video in cinema 4D waar e
 Om dit te doen stelde pieter voor om enkele geometrische vormen te animeren op Cinema 4D.
 
 
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/ec74dc7e-b2e6-4df1-aebf-2d9d910ee2a6
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/4d5701a5-c18c-4366-bd66-84c0bbed8e39
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/730e3aca-f7d7-46ff-9f4e-108294c5da19
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/72a75370-9994-416e-a33f-9431606b4957
+
+De wireframes verkreeg ik door een Atom Array boven mijn object te plaatsen, een volledig zwarte achtergrond te gebruiken en de materials voor de vormen enkel op emission te zetten.
+![Screenshot 2024-03-25 174604](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/63c1cfe7-02a7-4b7d-afda-847af51b8794)
+
+
 ## Tomorrowland AR experience
 
 Deze week kregen we een opdracht binnen van Tomorrowland, meer bepaald hun clothing line. Ze willen graag een AR experience voor hun nieuwe collectie die ze op hun social media kunnen launchen. 
