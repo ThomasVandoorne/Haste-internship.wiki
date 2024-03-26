@@ -4,7 +4,7 @@ Deze week besloten Pieter en Dieter te beginnen aan aan video voor hun socials, 
 
 Het uiteindelijke doel is om 3 videos te maken 1 van 30 seconden, 1 van 3 minuten en 1 die ertussenin valt. Voor Dieter en Pieter is dit een goede manier om aan te tonen dat je een boodschap op verschillende manieren kan overbrengen en dat content heel flexibel kan zijn, het is gewoon belangrijk om de juiste content te gebruiken voor de juiste situatie.
 
-## Script voor video
+### Script voor video
 
 [Haste video transcript.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/14747667/Haste.video.transcript.pdf)
 
@@ -22,6 +22,13 @@ Hier zijn de elementen die ik integreerde in de video:
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8fe32aad-4d09-4985-a5b2-0ef2b3f77ff9
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/75bdcace-aaab-485c-b7c7-92d23cf03c6e
+
+### Filter voor frame video
+
+Voor de beginnende shot van de video maakte Pieter een video in cinema 4D waar een man door een feed scrollt, het is een mysterieus beeld. Om dit te versterken willen we een soort "Jarvis" (futuristische elementen op interface van Iron Man) overlay gebruiken om diepte te creëeren en het beeld op te vullen.
+
+Om dit te doen stelde pieter voor om enkele geometrische vormen te animeren op Cinema 4D.
+
 
 ## Tomorrowland AR experience
 
