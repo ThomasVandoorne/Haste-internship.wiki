@@ -17,12 +17,12 @@ Dit is een transitie voor later in de video, ik werkte deze verder uit in cinema
 
 Door het toevoegen van rigid bodies en wind kon ik ervoor zorgen dat de rook op een organische manier kon bewegen.
 
-###From:
+### From:
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5578b275-35f7-492d-83c5-3b8f04ade2c1
 
 
-###To:
+### To:
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/209ea1fd-b297-4ef1-97e7-e7e749400727
 
