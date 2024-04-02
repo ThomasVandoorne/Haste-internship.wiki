@@ -15,5 +15,8 @@ Ik werkte nog verder aan de de videos die ik in cinema 4D maakte tot ik 4 defini
 
 Dit is een transitie voor later in de video, ik werkte deze verder uit in cinema 4D. We wouden rook toevoegen om het dramatischer te maken, dit deden we aan de hand van Pyro.
 
+###From:
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5578b275-35f7-492d-83c5-3b8f04ade2c1
+###To:
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/209ea1fd-b297-4ef1-97e7-e7e749400727
 
