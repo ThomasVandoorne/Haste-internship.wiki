@@ -42,3 +42,20 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5578b275-35
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/209ea1fd-b297-4ef1-97e7-e7e749400727
 
+### Rotoscoping
+
+In de video hebben we nog een transitie nodig waar we aan de hand van real footage een transitie doen. Ik keek op verschillende websites voor goede stock footage die we konden gebruiken: dit is de video waar we voor kozen.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/e55ad2fa-5022-4206-9602-3a11356dd885
+
+Om deze in het volledig plaatje van de video te integreren was het belangrijk om een custom background te hebben. Ik kreeg de taak om de video aan te passen zodat we alleen de handen en gsm van de video konden zien. 
+
+Ik deed dit aan de hand van rotoscoping, meerbepaald de Roto Brush Tool van After Effects. De video is vrij complex dus was dit vaak wat Trial and Error. Enkele technieken om dit vlotter te laten verlopen waren: contrast verhogen zodat de brush makkelijker het verschil ziet, motion blur en bewegingen toevoegen om kleine foutjes visueel te verstoppen...
+
+Dit was het uiteindelijke resultaat van deze week.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5cca4e52-3518-409c-a6dd-7653524a0f0a
+
+
+
+
