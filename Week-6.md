@@ -15,6 +15,8 @@ Ik werkte nog verder aan de de videos die ik in cinema 4D maakte tot ik 4 defini
 ![HUD 5](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/43b052dd-93a4-4cfb-a086-87f6a5d31e66)
 ![HUD 6](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/1e591d6d-5178-4674-b79d-337563e9375d)
 
+## Transition
+
 Dit is een transitie voor later in de video, ik werkte deze verder uit in cinema 4D. We wouden rook toevoegen om het dramatischer te maken, dit deden we aan de hand van Pyro.
 
 Door het toevoegen van rigid bodies en wind kon ik ervoor zorgen dat de rook op een organische manier kon bewegen.
