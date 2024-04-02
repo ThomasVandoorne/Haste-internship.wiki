@@ -19,6 +19,12 @@ Ik werkte nog verder aan de de videos die ik in cinema 4D maakte tot ik 4 defini
 
 Dit is een transitie voor later in de video, ik werkte deze verder uit in cinema 4D. We wouden rook toevoegen om het dramatischer te maken, dit deden we aan de hand van Pyro.
 
+Pyro was even zoeken om te laten werken met Octane renders. De kleuren waren niet eenvoudig om in te stellen aangezien de rook steeds een te donkere tint had. Om dit op te lossen moesten we de rook complexer te maken, wat het moeilijker maakte om deze uit te renderen.
+
+De computer had ook nog wat werk nodig: materials. We namen Apple's Space Gray als inspiratie voor de laptop. Om het materiaal er echt uit te laten zien voegde ik opnieuw flakes en een bump toe, zo is er een gevoel van textuur en diepte.
+
+De computer zweef op dit moment nog in de lucht, Pieter stelde voor om dit op te lossen door een eenvoudige tafel onder de laptop te plaatsen. Ik probeerde dit met 2 models te doen maar Dieter was hier geen fan van. We besloten uiteindelijk om een shadow onder de computer te plaatsen. Dit deden we aan de hand van een plane die we niet in de render tonen, maar deze was wel nog steeds reactive met de laptop. Dit zorgde ervoor dat de laptop schaduw had en er realistisch uitzag zonder onnodige elementen toe te voegen
+
 Door het toevoegen van rigid bodies en wind kon ik ervoor zorgen dat de rook op een organische manier kon bewegen.
 
 ### From:
