@@ -4,6 +4,8 @@
 
 Een van de opening shots voor de video van Haste is een persoon die door zijn social media scrolt, we zien de persoon van achteren in een donkere omgeving. De video's waar hij door scrolt worden groot afgebeeld achter het personage en zijn de lichtbron van deze shot. Dit is het eerste deel van de video en moet er dus voor zorgen dat de video sterk opent. We besloten om een HUD te ontwerpen die over de breedte van het scherm zich verspreid. 
 
+De HUD moest een futuristische look hebben, Dieter en Pieter stelden voor om inspiratie te nemen van Jarvis (een AI interface in de Iron Man films). We zochten op Pinterest naar inspiratie. Zaken die vaak voorkwamen waren geometrische vormen die op een unieke manier geanimeerd kunnen worden. 
+
 Ik werkte nog verder aan de de videos die ik in cinema 4D maakte tot ik 4 definitieve animaties had. Hiermee maakt ik in figma enkele iteraties, deze animeerde ik later nog in After Effects. De finale versie werd door Pieter geïntegreerd in de video.
 
 ![HUD 1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/dd3c4911-1a0a-4425-9d73-931c1613ae0a)
