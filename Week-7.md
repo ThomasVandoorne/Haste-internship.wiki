@@ -14,6 +14,8 @@ Dit is een render die ik maakte van de video in zijn geheel, enkele delen zullen
 
 Feedback in het algemeen van Pieter en Dieter is het volgende:
 * De transitie van de gsm na de eerst scene voelt volgens Pieter niet goed qua timing, Dieter vond dit in tegenstelling wel oke. Wanneer het deel van de statistieken is afgewerkt maken we een beslissing, zo zien we de volledige overgang.
+* De typo van "YOU" is nog niet goed leesbaar. Het effect met de kruisjes past wel goed binnen de stijl, maar we zullen het toch anders moeten aanpakken.
+* Bij de transitie van de laptop zullen we nog een webinar footage maken om dit beter te laten passen bij de voice-over.
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
 
