@@ -16,7 +16,7 @@ Feedback in het algemeen van Pieter en Dieter is het volgende:
 * De typo van "YOU" is nog niet goed leesbaar. Het effect met de kruisjes past wel goed binnen de stijl, maar we zullen het toch anders moeten aanpakken.
 * Bij de transitie van de laptop zullen we nog een webinar footage maken om dit beter te laten passen bij de voice-over.
 
-
+Verder in deze video zien we nog 2 zaken die ik heb uitgewerkt, namelijk de kruisjes op de YOU typografie en het implementeren van footage in de computer. Voor deze scene konden we de beweging van het scherm overnemen door de 3D functies van After Effects te gebruiken. We importeerden onze cinema 4D file en voegden de gewenste video hieraan toe. We renderden de computer eerst uit zonder rook, zo kon de video makkelijk in het scherm worden geplaatst. Later voegden we de originele video met rook toe als overlay.
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c34-44de-bd16-2973ade6e0f2
 
