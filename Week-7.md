@@ -12,8 +12,11 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c
 Met de gerotoscopete video die ik vorige week maakte was het tijd om een instagram feed toe te voegen aan de video.
 Ik maakte in figma de layout en importeerde deze dan in after effects om de transitie uit te werken. 
 
-Om de video op de juiste plaats te krijgen gebruikte ik een effect genaamd "Corner Pin". Dit is een zeer efficiënte manier om de hoeken van een compositie op de juiste posities te plaatsen. Mijn eerste aanpak was om dit frame per frame te doen, maar na ik dit deed zag ik dat er te veel geshake was in de video. Ik besloot om enkele keyframes achterwege te laten en easing toe te voegen, wat uiteindelijk voor een overtuigender resultaat zorgde.
 ![instagram feed](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/20060c37-d747-4ae2-ade3-f21461135ee4)
+
+Om de video op de juiste plaats te krijgen gebruikte ik een effect genaamd "Corner Pin". Dit is een zeer efficiënte manier om de hoeken van een compositie op de juiste posities te plaatsen. Mijn eerste aanpak was om dit frame per frame te doen, maar na ik dit deed zag ik dat er te veel geshake was in de video. Ik besloot om enkele keyframes achterwege te laten en easing toe te voegen, wat uiteindelijk voor een overtuigender resultaat zorgde.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/3f376282-5b32-4326-9929-29b4f3ac0bcf
 
 
 ## Stand van zaken Video
