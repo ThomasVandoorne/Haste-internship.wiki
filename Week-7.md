@@ -8,5 +8,7 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/e4802fd8-52
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/baecf6dc-cb4c-4b31-b31d-3a0a4353e003
 
 
+## Current progress on video
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
 
