@@ -1,4 +1,10 @@
-https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/baecf6dc-cb4c-4b31-b31d-3a0a4353e003
+## Jungle scene
+
+Voor de jungle scene van de de video stelde Pieter voor dat ik hier wat mee experimenteerde om te kijken hoe dit in zijn werk ging. Pieter maakte gebruik van een soort mist textuur die licht reflecteerde, samen met een material voor de objecten die puur zwart is zonder reflecties. 
+
+Dit zorgt ervoor dat we een mysterieuze scene kunnen maken. Ik voegde hier bovenop nog een rook simulatie aan toe, hier leerde ik reeds mee werken tijdens het uitwerken van de laptop scene. Ik probeerde ook om een luipaard te implementeren in de video en voegde ook animaties toe aan de palmbomen en struiken. De animatie van de planten is niet zichtbaar in de video door een te snelle en blurry uitwerking.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
 
 
 ## Stand van zaken Video
@@ -10,7 +16,9 @@ Feedback in het algemeen van Pieter en Dieter is het volgende:
 * De typo van "YOU" is nog niet goed leesbaar. Het effect met de kruisjes past wel goed binnen de stijl, maar we zullen het toch anders moeten aanpakken.
 * Bij de transitie van de laptop zullen we nog een webinar footage maken om dit beter te laten passen bij de voice-over.
 
-https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c34-44de-bd16-2973ade6e0f2
 
 
 ## Statistieken HUD
