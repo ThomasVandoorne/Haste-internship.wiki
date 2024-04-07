@@ -4,7 +4,7 @@ Voor de jungle scene van de de video stelde Pieter voor dat ik hier wat mee expe
 
 Dit zorgt ervoor dat we een mysterieuze scene kunnen maken. Ik voegde hier bovenop nog een rook simulatie aan toe, hier leerde ik reeds mee werken tijdens het uitwerken van de laptop scene. Ik probeerde ook om een luipaard te implementeren in de video en voegde ook animaties toe aan de palmbomen en struiken. De animatie van de planten is niet zichtbaar in de video door een te snelle en blurry uitwerking.
 
-https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c34-44de-bd16-2973ade6e0f2
 
 
 ## Stand van zaken Video
@@ -18,7 +18,7 @@ Feedback in het algemeen van Pieter en Dieter is het volgende:
 
 Verder in deze video zien we nog 2 zaken die ik heb uitgewerkt, namelijk de kruisjes op de YOU typografie en het implementeren van footage in de computer. Voor deze scene konden we de beweging van het scherm overnemen door de 3D functies van After Effects te gebruiken. We importeerden onze cinema 4D file en voegden de gewenste video hieraan toe. We renderden de computer eerst uit zonder rook, zo kon de video makkelijk in het scherm worden geplaatst. Later voegden we de originele video met rook toe als overlay.
 
-https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c34-44de-bd16-2973ade6e0f2
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2cfe2829-eaa9-4326-82d8-89200ce786ff
 
 
 ## Statistieken HUD
