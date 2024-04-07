@@ -7,6 +7,15 @@ Dit zorgt ervoor dat we een mysterieuze scene kunnen maken. Ik voegde hier boven
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5860f0f1-0c34-44de-bd16-2973ade6e0f2
 
 
+## Scrolling door feed
+
+Met de gerotoscopete video die ik vorige week maakte was het tijd om een instagram feed toe te voegen aan de video.
+Ik maakte in figma de layout en importeerde deze dan in after effects om de transitie uit te werken. 
+
+Om de video op de juiste plaats te krijgen gebruikte ik een effect genaamd "Corner Pin". Dit is een zeer efficiënte manier om de hoeken van een compositie op de juiste posities te plaatsen. Mijn eerste aanpak was om dit frame per frame te doen, maar na ik dit deed zag ik dat er te veel geshake was in de video. Ik besloot om enkele keyframes achterwege te laten en easing toe te voegen, wat uiteindelijk voor een overtuigender resultaat zorgde.
+![instagram feed](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/20060c37-d747-4ae2-ade3-f21461135ee4)
+
+
 ## Stand van zaken Video
 
 Dit is een render die ik maakte van de video in zijn geheel, enkele delen zullen nog wat extra uitgewerkt moeten worden zoals de statistieken en de outro.
