@@ -65,6 +65,14 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a2c079b7-dc
 
 # ESA
 
+We zijn momenteel ook bezig met onderhandelingen met het European Space Agency ook wel ESA genoemd. ESA is de Europese NASA, maar zij doen het een stuk slechter in verband met hun brand en recognisability. 
+
+Haste kan een voorstel doen om eventueel een contract van 10 jaar te krijgen, volgende week vrijdag zal Dieter zijn eerste voorstel doen.
+
+Ik zocht deze week relevante topics op die we tijdens deze presentatie kunnen voorstellen. Ik maakte ook een eerste versie van een presentatie, hier is het vooral belangrijk om een interessante flow te hebben.
+
+https://www.figma.com/proto/F61NFA1kCDZZwwpRbpKZe8/ESA-%2F-NASA---analyse?page-id=41%3A11&type=design&node-id=41-12&viewport=578%2C-874%2C0.37&t=fjHBDyQ51wEATpIk-1&scaling=contain&mode=design
+
 ![Tomorrowland briefing 1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/7e8a2418-50ef-4936-8b47-3365ed95aa89)
 ![Tomorrowland briefing 2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/5505dcbf-2a68-4f99-9fe8-6f1efb7674dc)
 ![Tomorrowland briefing 4](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/59a3cdc3-bc8f-4a17-b1b2-ca9a19df69b1)
