@@ -23,3 +23,15 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/bb497b30-74
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/731ade55-8ae8-4c5a-bdb8-6b0df0052301
 
+
+## Video opdracht Minh Tri
+
+Dieter stelde de resultaten die we tot nu toe behaalden voor aan de klant en zij vonden die top. Nu is het tijd om de beelden te verzamelen en deze af te werken in cinema 4D en After Effects. Dieter stelde voor om mensen via Fiver in te huren om video's te nemen verspreid over enkele grote steden. 
+
+Ik stelde voor om het eens aan Minh Tri Ha te vragen aangezien hij nu bezig is in zijn stage in Berlijn. De shots moeten duidelijk uit een wereldwijde stad komen en het moet duidelijk zijn dat het niet Antwerpen, Berlijn is hier dus perfect voor. 
+
+Ik stuurde hem de briefing door en liet hem weten dat hij me steeds kan sturen om feedback of vragen.
+[Tomorrowland briefing 1.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065923/Tomorrowland.briefing.1.pdf)
+[Tomorrowland briefing 2.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065922/Tomorrowland.briefing.2.pdf)
+
+
