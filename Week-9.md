@@ -9,3 +9,7 @@ Ik begon alvast met wat onderzoek te doen naar een efficiënte manier om de vide
 CamTrackAR was een relevante oplossing om je video over te zetten met 3D data erbij. 
 
 Jammer genoeg had deze app 1 groot probleem: de automatische stabiliser van je iPhone camera wordt niet gebruikt op deze app, dus zien de video's er heel onprofessioneel uit.
+
+## Foto's op iPhone => tracking cinema4D
+
+Aangezien we het gewenste resultaat niet bekomen met video's van CamTrackAR besloten we toch gewone video's te maken op onze iPhone. De video's moeten er als volgt uitzien: begin van je voeten / een zicht links of rechts => doe een spontane beweging zoals je net iets spectaculair zag => blijf vervolgens nog enkele seconden filmen.
