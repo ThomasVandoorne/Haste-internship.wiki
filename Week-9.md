@@ -46,6 +46,7 @@ Ik stuurde hem de briefing door en liet hem weten dat hij me steeds kan sturen o
 
 [Tomorrowland briefing 2.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065922/Tomorrowland.briefing.2.pdf)
 
+Tegen het einde van de week bezorgde Minh Tri ons de resultaten. De onderstaande video's zijn de assets die we geselecteerd hebben om te gebruiken voor ons eindresultaat die we in de loop van volgende week zullen afwerken.
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/957b2755-1eeb-4759-8973-1899e39d82fe
 
