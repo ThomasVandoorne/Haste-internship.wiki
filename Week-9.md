@@ -31,7 +31,11 @@ Dit is het resultaat die we bekwamen met 1 van onze testshots, Dieter hield zich
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/f59f46dd-6d70-44ad-bd41-296d8390e7cf
 
+Om dit resultaat te bekomen voegen we een motion tracker functie toe, waar we vervolgens onze png sequence kunnen oploaden. Wanneer je dit doet krijg je je video met een aangepaste camera. Nu voeg je tracking points toe. Je kan dit automatisch doen, maar dit is niet altijd de beste manier. Je zult vaak beter zelf de punten toevoegen, wanneer je 1 punt toevoegt kan je deze laten tracken via je timeline. Vaak doet je computer dit niet perfect, dus scrub je best door je keyframes om dit zo handmatig aan te passen.
 
+Nu kan je de punten 3D transformen, zo krijg je enkele tracking points en een camera om zo 3D elementen hierin toe te voegen. Vanaf hier voegde ik nog een plane toe als grond oppervlak, dit is een goede manier om je 3D element hierboven te laten zweven.
+
+![Screenshot 2024-04-22 172235](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/fe852387-b442-4365-b92b-d2f97b90768a)
 
 
 ## Video opdracht Minh Tri
