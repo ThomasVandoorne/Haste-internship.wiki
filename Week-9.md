@@ -31,7 +31,9 @@ Dieter stelde de resultaten die we tot nu toe behaalden voor aan de klant en zij
 Ik stelde voor om het eens aan Minh Tri Ha te vragen aangezien hij nu bezig is in zijn stage in Berlijn. De shots moeten duidelijk uit een wereldwijde stad komen en het moet duidelijk zijn dat het niet Antwerpen, Berlijn is hier dus perfect voor. 
 
 Ik stuurde hem de briefing door en liet hem weten dat hij me steeds kan sturen om feedback of vragen.
+
 [Tomorrowland briefing 1.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065923/Tomorrowland.briefing.1.pdf)
+
 [Tomorrowland briefing 2.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065922/Tomorrowland.briefing.2.pdf)
 
 
