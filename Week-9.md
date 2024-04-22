@@ -12,7 +12,7 @@ Jammer genoeg had deze app 1 groot probleem: de automatische stabiliser van je i
 
 ## Foto's op iPhone => tracking cinema4D
 
-Aangezien we het gewenste resultaat niet bekomen met video's van CamTrackAR besloten we toch gewone video's te maken op onze iPhone. De video's moeten er als volgt uitzien: begin van je voeten / een zicht links of rechts => doe een spontane beweging zoals je net iets spectaculair zag => blijf vervolgens nog enkele seconden filmen.
+Aangezien we het gewenste resultaat niet bekomen met video's van CamTrackAR besloten we toch gewone video's te maken op onze iPhone. De video's moeten er als volgt uitzien: begin van je voeten / een zicht links of rechts => doe een spontane beweging zoals je net iets spectaculair zag in de lucht => blijf vervolgens nog enkele seconden filmen.
 
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/d9f3b587-9c57-435d-9d28-a8fd6e526283
