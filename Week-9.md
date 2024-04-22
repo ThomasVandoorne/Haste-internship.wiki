@@ -1,1 +1,11 @@
-////
+# Tomorrowland: AR experience
+
+Voor de clothing line van Tomorrowland werd aan ons gevraagd om een video te maken met gebruik van AR. Na enkele gesprekken werd er besloten om een video te maken met verschillende fragmenten uit wereldsteden. Hier moeten de nieuwe letters van Tomorrowland als een soort ballonnen rondzweven. 
+
+Ik begon alvast met wat onderzoek te doen naar een efficiënte manier om de video te realiseren. Het was belangrijk dat we op een of andere manier de beweging van de camera zo goed mogelijk te recreëren in 3D. Aangezien de videos op iPhone zullen gemaakt worden zochten we naar een app die video's kan maken en tegelijkertijd ook 3D punten kan vastleggen en overzetten naar Cinema 4D.
+
+## CamTrackAR app
+
+CamTrackAR was een relevante oplossing om je video over te zetten met 3D data erbij. 
+
+Jammer genoeg had deze app 1 groot probleem: de automatische stabiliser van je iPhone camera wordt niet gebruikt op deze app, dus zien de video's er heel onprofessioneel uit.
