@@ -24,9 +24,19 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/bb497b30-74
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/731ade55-8ae8-4c5a-bdb8-6b0df0052301
 
 
+
+## Uitwerking testshots
+
+Dit is het resultaat die we bekwamen met 1 van onze testshots, Dieter hield zich bezig met het animeren van de letters, dus kon ik deze animatie toevoegen aan de scene wanneer alles goed getrackt was.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/f59f46dd-6d70-44ad-bd41-296d8390e7cf
+
+
+
+
 ## Video opdracht Minh Tri
 
-Dieter stelde de resultaten die we tot nu toe behaalden voor aan de klant en zij vonden die top. Nu is het tijd om de beelden te verzamelen en deze af te werken in cinema 4D en After Effects. Dieter stelde voor om mensen via Fiver in te huren om video's te nemen verspreid over enkele grote steden. 
+Dieter stelde de resultaten die we tot nu toe behaalden voor aan de klant en zij vonden die top. Nu is het tijd om de beelden te verzamelen en deze af te werken in cinema 4D en After Effects. Dieter stelde voor om mensen via Fiverr in te huren om video's te nemen verspreid over enkele grote steden. 
 
 Ik stelde voor om het eens aan Minh Tri Ha te vragen aangezien hij nu bezig is met zijn stage in Berlijn. De shots moeten duidelijk uit een wereldwijde stad komen en het moet duidelijk zijn dat het niet Antwerpen, Berlijn is hier dus perfect voor. 
 
