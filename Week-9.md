@@ -47,3 +47,18 @@ Ik stuurde hem de briefing door en liet hem weten dat hij me steeds kan sturen o
 [Tomorrowland briefing 2.pdf](https://github.com/ThomasVandoorne/Haste-internship/files/15065922/Tomorrowland.briefing.2.pdf)
 
 
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/957b2755-1eeb-4759-8973-1899e39d82fe
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/ea34bf9d-32c9-4d9d-967b-5cad25801e45
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/43be6a55-50e7-4a82-8be8-977168eb6136
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/b14eeb21-1972-42c1-8f2b-532e6491719c
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a2c079b7-dcf4-4219-9bde-853e066c2caf
+
+
