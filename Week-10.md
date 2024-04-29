@@ -25,6 +25,14 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/6b433ad2-80
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/1d691e08-01a2-4c61-9775-c0f206c739f0
 
 ## ESA: presentation
+
+Op vrijdag stond ook een call met ESA op het programma, dus moest er nog aan de slides gewerkt worden om deze te kunnen gebruiken.
+Ik gebruikte een flow die ik ook op de BAP gebruikte, deze begint met de empathie van de klant op te wekken en gaat na het vertellen van een verhaal dieper in in wat de oplossing is. 
+
+Ik maakte de presentatie zo relevant mogelijk met de visie van Haste, zij wouden graag inspelen op de thumbnails, youtube animaties...
+
+Jammer genoeg werd de call gecancelled aangezien de persoon uit ESA een dubbele boeking had.
+
 ![1](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8042e940-704d-40c2-9005-1ee8c2e718bf)
 ![2](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a51d9ce2-1fd1-46a2-9f22-69e905e908ac)
 ![3](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2534604c-27e7-4e5c-9bb4-8e2a13db499c)
