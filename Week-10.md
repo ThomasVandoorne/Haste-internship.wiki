@@ -6,6 +6,7 @@ Dieter maakte de models van de letters en gaf ze een rigid body en turbulence om
 Enkele problemen waren hierbij:
 - Bij grote bewegingen kan cinema 4D enkel tracken vanaf de camera weer stabiel staat, dit zorgde ervoor dat we manueel moesten tracken vanaf het moment dat de ballonnen in beeld zouden komen.
 - De keyframes die we op de camera maakten voor ons getrackte gedeelte werden niet opgeslaan => we moesten dus telkens een tweede file maken waar we de camera en het object moesten in pasten.
+- We hadden opeens ook door dat sommige frames dubbel werden afgespeeld, dit zorgde voor kleine fouten in de animaties. De frame rates van de videos, after effects files en cinema 4D files waren niet op elkaar afgestemd. De videos die Minh Tri doorstuurde waren 24 fps, terwijl we in 30 fps werkten.
 
 ## Resultaten
 
