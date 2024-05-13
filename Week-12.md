@@ -1,5 +1,9 @@
 # New Particle System Cinema 4D
 
+Cinema 4D heeft onlangs in een nieuwe update een nieuwe particle functie toegevoegd aan de software. Aangezien Dieter en Pieter graag hun social media uit zouden breiden kreeg ik als opdracht om hiermee iets te proberen en dit dan eventueel op hun socials te plaatsen.
+
+
+
 https://www.youtube.com/watch?v=CfXRQY8P_68
 
 <img width="1265" alt="Screenshot 2024-05-13 at 16 03 21" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/9a448762-a603-48da-818c-ded4328c3d8e">
