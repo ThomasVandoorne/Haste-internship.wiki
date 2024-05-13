@@ -2,7 +2,7 @@
 
 Cinema 4D heeft onlangs in een nieuwe update een nieuwe particle functie toegevoegd aan de software. Aangezien Dieter en Pieter graag hun social media uit zouden breiden kreeg ik als opdracht om hiermee iets te proberen en dit dan eventueel op hun socials te plaatsen.
 
-
+Ik kijk op youtube naar een tutorial over dit onderwerp en volgde deze compleet om te eens na te kijken wat er mogelijk is met deze functie. Na enkele testdingen te maken keek ik even op pinterest om te checken als ik inspiratie zou kunnen vinden die bij de particles aansluiten.
 
 https://www.youtube.com/watch?v=CfXRQY8P_68
 
