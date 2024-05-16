@@ -7,6 +7,10 @@ Haste maakt voor Studay Antwerp de branding dit jaar. Een van de eerste zaken di
 
 
 # Omnilight
+![008foto](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/df4e4de8-5e6b-46b6-bdb2-f02b11576e2a)
+
+
+
 ![008-lightingquality](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/e52119cf-8262-4e9f-9882-5a207585a439)
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/47d4d772-f563-4927-9b4f-170095853f5b
