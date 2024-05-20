@@ -1,3 +1,13 @@
+
+# Finalizing video particles
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/6ac1204a-e338-43cd-8fe4-13d16092e727
+
+
+
+
+
 # Studay Antwerpen 2024
 
 Haste maakt voor Studay Antwerp de branding dit jaar. Een van de eerste zaken die in orde gebracht moeten worden is de poster voor het evenement.
