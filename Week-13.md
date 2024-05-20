@@ -1,6 +1,12 @@
 
 # Finalizing video particles
 
+De look en feel van de particles video was intussen vrij goed, om het interessanter te maken besloot ik 4 verschillende camera angles te gebruiken. Ik keek naar het algemeen resultaat van de particles en zocht interessante bewegingen die gegenereerd werden en animeerde cameras op een gelijkaardig tempo om zo smooth transitions te creëeren.
+
+Het toevoegen van een overlay was iets waarvan ik dacht dat het veel bij kan leveren voor het algemeen resultaat. Ik recreëerde een filter die Haste reeds gebruikte voor enkele social media video's en stemde deze zo goed mogelijk af bij de video.
+
+Om een loop effect te maken voor de socials en binnen de algemene stijl van Haste te blijven stemde ik hun logo animatie af in het begin en einde van de video. Door deze te reversen krijgen we een logo reveal die meteen weer verdwijnt met een gepaste timing.
+
 
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/6ac1204a-e338-43cd-8fe4-13d16092e727
 
