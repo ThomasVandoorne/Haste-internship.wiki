@@ -16,7 +16,9 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/6ac1204a-e3
 
 # Studay Antwerpen 2024
 
-Haste maakt voor Studay Antwerp de branding dit jaar. Een van de eerste zaken die in orde gebracht moeten worden is de poster voor het evenement.
+Haste maakt voor Studay Antwerp de branding dit jaar. Een van de eerste zaken die in orde gebracht moeten worden is de poster voor het evenement. 
+
+Dieter focuste zich op de visuals en de algemene vibe van de poster en vroeg aan mij om een paar combinaties van een display en body font voor te stellen. Hij toonde me nog niets van de branding zodat ik met een open mind kon zoeken naar fonts die ik persoonlijk mooi vind. Er waren 2 voorwaarden: liefst gratis / goedkoop en niet op Adobe Fonts (aangezien dit niet makelijk te delen is met medewerknemers, de klant... die geen adobe membership hebben.
 
 <img width="834" alt="Screenshot 2024-05-16 at 16 38 36" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/91ffa198-00de-4a93-ba4c-9628d631868b">
 <img width="732" alt="Screenshot 2024-05-16 at 16 46 00" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/7b883a04-bcf4-4dbc-b5a9-77889a37f6fd">
