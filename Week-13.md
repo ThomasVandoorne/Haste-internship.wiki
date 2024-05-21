@@ -34,11 +34,20 @@ Dit is een voorbeeld van de fonts in combinatie met de visuals van Dieter. Het l
 
 
 # Omnilight
+
+Deze week werkten we ook verder aan Omnilight. Pieter was bezig met elke shot zo goed mogelijk uit te werken om dit via een storyboard duidelijk te kunnen communiceren met de klant. Een van de shots was hij nog niet tevreden mee, hij wou uiteindelijk een foto die hij van Omniliner kreeg recreëeren en deze dat te animeren. Dit mocht ik doen met de assets die beschikbaar waren.
+
 ![008foto](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/df4e4de8-5e6b-46b6-bdb2-f02b11576e2a)
-
-
 
 ![008-lightingquality](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/e52119cf-8262-4e9f-9882-5a207585a439)
 
+Het tweede wat ik deze week voor deze opdracht kon doen was het herwerken van een bepaalde shot: een dissectie van een van hun lichten. Pieter maakte dit door het licht op de grond te leggen en zo met effectors de onderdelen aan de kant te schuiven. Hij wou uiteindelijk een gelijkaardige shot maar dan met de lamp nog steeds hangend aan het plafond. Ik kreeg zijn originele file en gebruikte assets van andere shots om deze in een ruimte te hangen en zocht naar verschillende effectors om een interessant resultaat te bekomen terwijl alle onderdelen nog steeds zichtbaar waren. Ik maakte een animatie waar de onderdelen losklikten en met een soort space gravity naar beneden zweefden.
+
 https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/47d4d772-f563-4927-9b4f-170095853f5b
+
+Ik renderde deze shot in een lage sample rate uit en toonde dit aan Pieter. Hij vond de animatie goed, maar de LED strip was niet correct. Dit werkte ik dan ook opnieuw uit.
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/560d7f17-daca-4a75-850d-4191d9959b81
+
+
 
