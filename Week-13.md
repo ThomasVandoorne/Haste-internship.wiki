@@ -23,6 +23,7 @@ Dieter focuste zich op de visuals en de algemene vibe van de poster en vroeg aan
 <img width="834" alt="Screenshot 2024-05-16 at 16 38 36" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/91ffa198-00de-4a93-ba4c-9628d631868b">
 <img width="732" alt="Screenshot 2024-05-16 at 16 46 00" src="https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/7b883a04-bcf4-4dbc-b5a9-77889a37f6fd">
 
+Ik toonde deze voorstellen aan Dieter, hij vond het font Newake de beste maar wou dat ik nog eens op zoek ging naar alternatieven en andere body fonts. Een gelijkaardige font zoals Newake vond ik niet meteen en besloten we dus ook hiermee verder te gaan. Voor de body waren er dan wel weer veel opties. Dieter stelde voor om te kiezen voor een serif, ik besprook dit met hem omdat ik dit niet meteen een goed idee vond voor body tekst en dit in het algemeen niet vaak gebruik. Toch moedigde Dieter me aan om dit toch te proberen, zo kon ik ook wat uit mijn comfort zone stappen.
 
 # Omnilight
 ![008foto](https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/df4e4de8-5e6b-46b6-bdb2-f02b11576e2a)
