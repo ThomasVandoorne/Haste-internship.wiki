@@ -30,6 +30,10 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c50856db-2b
 
 # Test-opdracht: Haste
 
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/8c75edd9-6d86-40a6-8401-a4b964b34c97
+
+
+
 # Advertisement: Haste
 
 # Tommorowland: Store Collection
