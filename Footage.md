@@ -152,3 +152,10 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/0a1a45d3-e4
 
 
 # Particles Opdracht: Haste
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/7c4da225-0da5-4550-9fb1-7276d75c8cf4
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a6ad9a66-e996-46e2-a76c-1070830d0808
+
