@@ -134,4 +134,21 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/2310b64a-2d
 
 # Delta Light - Omniliner
 
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/81256c98-4ebb-40d2-88ec-8addc13bb2bf
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/30110184-e4bb-4a3a-a6fc-56b6650fa004
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/eb027261-5eb1-44a2-b1ee-cccaf91fb57a
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/de501043-8d1d-4242-8504-a8d5ea89b9af
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/0a1a45d3-e4ee-4db5-afff-e215a6efc351
+
+
+
 # Particles Opdracht: Haste
