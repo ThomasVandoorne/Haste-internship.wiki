@@ -17,6 +17,17 @@ https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/854a11ac-ca
 
 # Oval Office: Ultimas
 
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/a6d828ab-4af6-46bf-86ce-5267d1f8a5d4
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/0582a0e2-9566-453f-af62-5083e2ddadd3
+
+
+https://github.com/ThomasVandoorne/Haste-internship/assets/115547823/c50856db-2ba8-4c17-8f91-4e6d84c910ad
+
+
+
+
 # Test-opdracht: Haste
 
 # Advertisement: Haste
